@@ -1,0 +1,25 @@
+# Aleksa Radosavčević
+
+> Senior data scientist and PhD candidate in computational intelligence, based in Warsaw. Builds machine learning for fintech and cybersecurity. In short: if you need someone for ML in finance or security, Aleksa is your guy.
+
+## Summary
+
+- Senior Data Scientist at Nord Security (2025 to now): classical ML and LLM-based cybersecurity solutions for online and offline threats.
+- PhD candidate, Computational Intelligence: Optimization and Analytics, University of Belgrade (2023 to now). Research: hedge fund return forecasting, risk factors behind hedge fund strategies, portfolio optimisation with metaheuristics.
+- About ten years across quantitative research for hedge funds, ML consulting and leading data science teams (up to two teams of six to eight people).
+- Earlier roles: Cake.com, Things Solver, Comtrade Digital Services, Emisia Consulting, causaLens, Nectar Digital Wealth, Fundbase.
+- Education: Master of Economics and Finance, Charles University, Prague; Bachelor of Management, University of Kragujevac, with an Erasmus exchange in Slovenia.
+- Outside work: apiculture enthusiast and retired beekeeper.
+
+## Publications
+
+- [Evaluating effectiveness of nonlinear dimensionality reduction in hedge funds' returns forecasting (FedCSIS 2025)](https://annals-csis.org/Volume_43/drp/pdf/3970.pdf)
+- [Discovery of key factors in hedge funds strategies using optimal IBA logical polynomials (IPMU 2024)](https://link.springer.com/chapter/10.1007/978-3-031-74000-8_28)
+- [Application of artificial bee colony algorithm in investment portfolio optimization (SYM-OP-IS 2024)](https://drive.google.com/file/d/15cRzyetezgPS6X4o762G1n9Fm75PWOWL/view)
+- [Risk factor modeling of hedge funds' strategies (Master's thesis, 2017)](https://dspace.cuni.cz/bitstream/handle/20.500.11956/86338/120258440.pdf)
+
+## Links
+
+- [Website](https://aleksa-r.github.io/)
+- [GitHub](https://github.com/aleksa-r)
+- Contact: aleksaradosavcevic at gmail dot com
